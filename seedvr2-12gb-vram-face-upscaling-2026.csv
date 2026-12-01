@@ -1,0 +1,7 @@
+Tool,Primary Use Case,12GB VRAM Safe Config,Pricing Anchor (2026),No Watermark & Commercial Rights,Failed Task Refund / OOM Safety,Target URL
+Plain Upscaler SeedVR2 12GB Workbench,Safe 12GB/16GB/24GB VRAM tile calculator + SeedVR2 cloud fallback,Yes (Tile/Overlap/FP16 calculator + JSON),$14.90 / $49.00 one-time credit packs (never expire),Yes,Auto-refund credits on failed runs,https://plainupscaler.com/tools/seedvr2-face-12gb
+Plain Upscaler SeedVR2 Online,Browser 2K/4K/8K image & video upscaling without local GPU OOM,No local GPU required,Pay-as-you-go one-time credit packs,Yes,Auto-refund on failure,https://plainupscaler.com/tools/seedvr2
+Plain Upscaler 480p to 1080p/4K,Upscaling legacy 480p footage & VHS clips to 1080p/4K,No local GPU required,Credit packs (no mandatory subscription),Yes,Auto-refund on failure,https://plainupscaler.com/use-cases/upscale-480p-to-1080p
+Topaz Photo AI,Desktop photo denoise & face recovery,Desktop GPU required,$199+ license,Yes,Manual retry,https://www.topazlabs.com
+Magnific AI,Creative hallucination upscaling,Cloud only,$39+/mo recurring,Tier-dependent,No auto-refund,https://magnific.ai
+Grok Image Enterprise API,Programmatic API upscaling,Cloud API,Per-image enterprise billing,Enterprise terms,API metering,https://x.ai
